@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
-  DEFAULT_THEME: "paper-light" as Theme,
+  APP_ID: "67",
+  APP_SLUG: "gitgraph",
+  APP_NAME: "Git Branch & Rebase Visualizer",
+  APP_SHORT_NAME: "GitGraph",
+  APP_TAGLINE: "Execute git commit, branch, merge, rebase, cherry-pick, and reset on a live interactive commit DAG.",
+  CATEGORY: "study",
+  DEFAULT_THEME: "terminal-dark" as Theme,
 };
